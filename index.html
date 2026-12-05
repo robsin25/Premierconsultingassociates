@@ -317,6 +317,58 @@
 
     .contact-value:hover { color: var(--gold); }
 
+    /* COMPANIES */
+    .companies {
+      padding: 120px 60px;
+    }
+
+    .companies-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2px;
+    }
+
+    .company-card {
+      padding: 56px 48px;
+      background: #141414;
+      border: 1px solid #2a2a2a;
+      transition: border-color 0.3s;
+    }
+
+    .company-card:hover { border-color: var(--gold); }
+
+    .company-status {
+      display: inline-block;
+      font-size: 0.6rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--gold);
+      border: 1px solid rgba(184,155,106,0.4);
+      padding: 6px 14px;
+      margin-bottom: 28px;
+    }
+
+    .company-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      font-weight: 300;
+      margin-bottom: 8px;
+    }
+
+    .company-type {
+      font-size: 0.65rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--gray);
+      margin-bottom: 20px;
+    }
+
+    .company-desc {
+      font-size: 0.82rem;
+      line-height: 1.8;
+      color: var(--gray);
+    }
+
     /* FOOTER */
     footer {
       padding: 32px 60px;
@@ -363,6 +415,7 @@
       .divider { margin: 0 24px; }
       .services { padding: 80px 24px; }
       .about { padding: 80px 24px; grid-template-columns: 1fr; gap: 40px; }
+      .companies { padding: 80px 24px; }
       .contact { padding: 80px 24px; grid-template-columns: 1fr; gap: 40px; }
       footer { padding: 24px; flex-direction: column; gap: 12px; text-align: center; }
     }
@@ -386,6 +439,7 @@
     <ul class="nav-links">
       <li><a href="#services">Services</a></li>
       <li><a href="#about">About</a></li>
+      <li><a href="#companies">Companies</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -459,6 +513,26 @@
           <div class="stat-number">MI</div>
           <div class="stat-label">Metro Detroit Based</div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPANIES -->
+  <section class="companies" id="companies">
+    <p class="section-label">Our Companies</p>
+    <h2 class="section-title">A Growing Family of Businesses</h2>
+    <div class="companies-grid">
+      <div class="company-card">
+        <span class="company-status">Coming Soon</span>
+        <h3 class="company-name">A1 Car Rentals</h3>
+        <div class="company-type">Vehicle Rentals</div>
+        <p class="company-desc">Private fleet vehicle rentals serving Metro Detroit, for personal and business needs.</p>
+      </div>
+      <div class="company-card">
+        <span class="company-status">Coming Soon</span>
+        <h3 class="company-name">Premier Credit</h3>
+        <div class="company-type">Credit Restoration</div>
+        <p class="company-desc">Helping individuals review their credit reports and dispute items that are inaccurate, outdated, or unverifiable.</p>
       </div>
     </div>
   </section>
